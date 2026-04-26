@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+</head>
+<style>
+@font-face {
+font-family: 'cato';
+/* Link de um servidor que entrega o arquivo da fonte pronto para o navegador */
+src: url('super_mario_64/Super Mario 64.ttf') format('opentype');
+}
+
+
+
+#sla{
+border: 5px solid black;
+border-radius: 30px;
+position: absolute;
+top: 110px;
+right: 930px;
+width: 350px;
+height: 350px;
+
+}
+html{
+
+scrollbar-color: rgb(212, 81, 81);
+width: 600px;
+background-image:url(https://upload.wikimedia.org/wikipedia/en/c/c1/Super_Mario_Clouds.gif);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+scrollbar-color: rgb(182, 38, 38);
+background-color: "cor";
+}
+#perfil{
+
+
+}
+#curri{
+color: rgb(42, 11, 11);
+
+font-size: 55px;
+font-family: 'cato', sans-serif;
+position: absolute;
+top: -30px;
+}
+#text{
+position: absolute;
+right: 500px;
+}
+
+.retangulo{
+z-index: -1;
+background-color: aliceblue;
+width: 800px;
+height: 2000px;
+position: absolute;
+top: 30px;
+right:450px ;
+margin: 0 auto;
+padding: 40px;
+box-shadow: 0 0 10px rgb(0, 0, 0, 0.1);
+
+}
+#re{
+font-size: 30px;
+position: auto;
+
+}
+
+section{
+padding-top: 35px;
+border-bottom: solid;
+color: black;
+
+}
+#kk{
+font-size: 14.5px;
+position: absolute;
+right: 463px;
+top: 500px;
+}
+
+#aaa{
+    
+    font-size: 15.5px;
+position: absolute;
+right: 610px;
+top: 870px;
+}
+#qq{
+    position: absolute;
+    top: 1500px;
+    right: 860px;
+
+}
+
+
+
+
+</style>
+<script>
+
+</script>
+<body>
+<section id="text">
+<h1 id="re"> Nome: Mario da Silva Pereira</h1>
+<h1> idade: 40</h1>
+<b style="font-size: 20px;">Habilidades:</b>
+<ul>    
+    <li>•Prestativo </li>
+    <li>Empresario </li>
+    <li>Leal</li>
+    <li>Fez um curso de encanamento aos 10 anos de idade</li>
+     
+</ul>
+
+<p></p>
+
+
+</section>
+<img id = "sla" src="https://static.wikia.nocookie.net/64pedia/images/2/29/Mario.webp/revision/latest?cb=20250317210618">
+
+
+
+<section id="kk">
+<ul>
+<h1>Experiências:</h1>
+<li>Salvou o Reino do Cogumelo inúmeras vezes</li>
+<li>Resgatou a Princesa Peach das garras do vilão Bowser em diversas ocasiões, demonstrando coragem, persistência e habilidades excepcionais.</li>
+
+<li>Especialista em operações de resgate</li>
+<li>Atuou em ambientes hostis como castelos, vulcões, desertos e até no espaço, sempre completando missões com sucesso.</li>
+
+<li>Atleta de elite multifuncional</li>
+<li>Participou e venceu competições de kart (como em Mario Kart), tênis, futebol e Jogos Olímpicos, mostrando versatilidade esportiva.</li>
+
+<li>Explorador interdimensional</li>
+<li>Viajou por diferentes mundos e galáxias, como em Super Mario Galaxy, enfrentando desafios gravitacionais e desconhecidos.</li>
+
+<li>Derrotou ameaças globais</li>
+<li>Impediu planos de dominação de Bowser e outros inimigos, protegendo não só o Reino do Cogumelo, mas também outros mundos.</li>
+
+<li>Trabalho em equipe e liderança</li>
+<li>Colaborou com personagens como Luigi, Toad e Yoshi em diversas missões.</li>
+
+<li>Habilidades especiais</li>
+<li>Uso avançado de power-ups (como cogumelos, flores de fogo e estrelas), adaptação rápida a novas habilidades e ambientes.</li>
+</ul>
+</section>
+
+
+
+<section id="aaa">
+<ul>
+    <h1>Ensino</h1>
+    
+        <li> Realizou um curso de esgotamento mental, confundindo e estabeleceu relação entre esgoto e esgotamento
+        </li>
+        
+        <a href= "https://www.interdisciplinaremsaude.com.br/Volume_33/Trabalho_05_2025.pdf">prova</a> 
+     <li> Fez 60h de um curso de tratamento de esgoto</li>
+     <a href= "https://www.cursosdeformacao.com.br/cursos/tecnicas-profissionais/tratamento-de-esgotos"> Site do Curso</a>
+    
+    </ul>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/-Xo4WNDuY2E?si=3WYqySKmfe26drFe" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    
+</section>
+
+<div class="retangulo">
+
+</div>
+
+<section id="qq">
+    <h1 style="font-size: 60px;">Contato</h1>
+    <h1>Email: marionobros@gmail.com</h1>
+    <h1>Numero: 646464646-64 </h1>
+</section>
+
+
+  
+</body>
+</html>
